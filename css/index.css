@@ -114,7 +114,7 @@ img {
 
 
 .btn-whatsapp {
-  background: linear-gradient(135deg, #25D366, #1ebe5d);
+  background: linear-gradient(135deg, #d38a25, #d38a25);
   color: #fff;
   border-radius: 999px; /* ovalado perfecto */
   padding: 14px 24px;
@@ -192,5 +192,41 @@ img {
 @media (max-width: 575px) {
   .footer-icon i {
     font-size: 2rem;
+  }
+}
+
+
+
+
+@media (max-width: 576px) {
+
+  /* Cards más chicas */
+  .submenu-opciones {
+    padding-top: 40px;
+    padding-bottom: 30px;
+  }
+
+  .submenu-opciones .card {
+    border-radius: 40px;
+  }
+
+  /* Imagen mucho más baja */
+  .submenu-opciones .card-img-top {
+    height: 100px;
+  }
+
+  /* Menos padding interno */
+  .submenu-opciones .card-body {
+    padding: 0.75rem;
+  }
+
+  .submenu-opciones .card-title {
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .submenu-opciones .card-text {
+    font-size: 0.85rem;
+    line-height: 1.3;
   }
 }
