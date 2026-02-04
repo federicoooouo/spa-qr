@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@300;400;500;700&display=swap');
+
+.brand-name {
+    font-family: 'Sawarabi Gothic', sans-serif;
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+    text-transform: none; 
+    color: #000;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-family: 'Roboto', sans-serif; 
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Bebas Neue', sans-serif;
+}
+.btn {
+    font-family: 'Roboto', sans-serif;
+}
+img {
+    max-width: 100%;
+}
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.section-title{
+    padding-top: 50px;
+}
+/* navbar */
+.navbar-logo {
+    height: 80px;      
+    width: auto;
+    max-width: 100%;    
+    object-fit: contain;
+    transition: all 0.3s ease;
+}
+.navbar .nav-link {
+    font-family: 'Roboto', sans-serif; 
+    font-weight: 600;                  
+}
+.navbar .container {
+    display: flex;
+    flex-direction: row;           
+    justify-content: space-between; 
+    align-items: center;
+    width: 100%;
+    padding: 0 1rem;
+}
+
+.navbar .w-100.d-flex {
+    justify-content: flex-end;
+    gap: 1.5rem; 
+}
+
+
+/* cards*/
+.submenu-opciones {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding-top: 80px;
+  padding-bottom: 60px;
+  gap: 20px;
+}
+
+.submenu-opciones .card {
+  border-radius: 30px; 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  flex-basis: calc(25% - 20px);
+  text-align: center;
+  overflow: hidden; 
+}
+
+.submenu-opciones .card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+}
+
+.submenu-opciones .card-img-top {
+  height: 200px;
+  object-fit: cover;
+  border-top-left-radius: 30px;
+  border-top-right-radius: 30px;
+}
+
+.submenu-opciones .card-body .btn {
+  margin-top: 10px;
+  background-color: #EDA35A; 
+  color: #000000; 
+  border-radius: 50px; 
+  font-weight: 600;
+  padding: 0.6rem 1.5rem;
+  transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+  border: none;
+}
+
+.submenu-opciones .card-body .btn:hover {
+  background-color: #ffffff; 
+  color: #EDA35A; 
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+  border: 2px solid #000000;
+}
+
+
+.btn-whatsapp {
+  background: linear-gradient(135deg, #25D366, #1ebe5d);
+  color: #fff;
+  border-radius: 999px; /* ovalado perfecto */
+  padding: 14px 24px;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  box-shadow: 0 8px 18px rgba(37, 211, 102, 0.35);
+  transition: all 0.3s ease;
+}
+
+.btn-whatsapp:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 22px rgba(37, 211, 102, 0.45);
+  color: #fff;
+}
+
+.btn-whatsapp:active {
+  transform: scale(0.97);
+}
+
+
+
+
+
+
+
+
+/* el famisisimo footer*/
+.footer {
+  background-color: #000000; 
+  color: #ffffff;
+  padding: 40px 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-icon i {
+  color: #EDA35A; 
+  transition: transform 0.3s, color 0.3s;
+}
+
+.footer-icon i:hover {
+  transform: translateY(-5px);
+  color: #FFC107; 
+}
+
+.footer-icon p {
+  font-size: 0.9rem;
+  margin-top: 5px;
+  text-align: center;
+}
+
+.footer hr {
+  margin: 1rem 0;
+  border-color: rgba(255,255,255,0.2);
+}
+
+.footer small {
+  font-size: 0.8rem;
+  color: #C1C1C1;
+}
+
+@media (max-width: 991px) {
+  .footer {
+    padding: 30px 15px;
+  }
+}
+
+@media (max-width: 575px) {
+  .footer-icon i {
+    font-size: 2rem;
+  }
+}
